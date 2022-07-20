@@ -32,4 +32,4 @@ dados_intermediarios.csv|Contém Tickers de Ações e Bdrs possívelmente dispon
 Arquivos de saída
 nome                   |descrição                                                       |
 -----------------------|----------------------------------------------------------------|
-cotacoes_historicas.csv|Contém cotacoes históricas de Ações e Bdrs dispoíveis na Bovespa|
+cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs dispoíveis na Bovespa|
