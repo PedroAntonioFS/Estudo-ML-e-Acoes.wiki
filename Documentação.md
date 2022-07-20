@@ -7,7 +7,7 @@
 # Passos da Metodolgia
 ## Seleção
 ### Seleção - Pt 1
-A partir dos ativos fornecidos, um algoritmo foi aplicado para coletar dados fudamentalistas do website Status Invest
+A partir dos ativos fornecidos, um algoritmo foi aplicado para coletar dados fudamentalistas do website Status Invest.
 
 Arquivos de entrada
 nome                |descrição                                                          |
@@ -22,7 +22,7 @@ dados_fudamentalistas.csv|Contém dados fundamentalistas de Ações e Bdrs dispo
 dados_intermediarios.csv |Contém os mesmos dados de Tickers_Bovespa.xlsx, porém formatados em uma tabela bidimensional|
 
 ### Seleção - Pt 2
-A partir dos ativos fornecidos, um algoritmo foram aplicadas para coletar cotações históricas do website Yahoo Finance
+A partir dos ativos fornecidos, um algoritmo foram aplicadas para coletar cotações históricas do website Yahoo Finance.
 
 Arquivos de entrada
 nome                     |descrição                                                                                               |
