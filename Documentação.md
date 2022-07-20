@@ -2,7 +2,7 @@
 
 > [Passos da Metodologia](#passos-da-metodolgia)
 
-> 1. [Seleção](#selecao)
+> 1. [Seleção](#seleção)
 
 > [Outro Códigos](outros-codigos)
 
