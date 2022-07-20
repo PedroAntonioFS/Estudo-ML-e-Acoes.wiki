@@ -35,3 +35,81 @@ Arquivos de saída
 nome                   |descrição                                                       |
 -----------------------|----------------------------------------------------------------|
 cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs dispoíveis na Bovespa|
+
+# Outros Códigos
+## facade
+### classes
+#### SeleniumFacade
+Fachada para rotinas do Selenium. Seus métodos são estáticos.
+
+> métodos
+		
+* open_with_firefox
+
+Cria uma WebDriver para o navegador Firefox, além de especificar "--headless" nas opções.
+
+* get
+
+Usa o WebDriver para acessar um determinado URL
+		
+* close
+
+Finaliza o WebDriver
+
+* click_button
+
+Clica em um botão disponível na página
+
+#### WebDriverWaitFacade
+Fachada para rotinas relacionados a objetos do tipo WebDriverWait do Selenium. Seus métodos são estáticos.
+
+> métodos
+* setup
+
+Inicializa um instância da classe WebDriverWait
+
+* wait_until_clickable
+
+Para a executação até um determinado elemento esteja disponível para clicar ou estoure o tempo definido na instância de WebDriverWait
+
+* wait_until_visible
+
+Para a executação até um determinado elemento esteja visível ou estoure o tempo definido na instância de WebDriverWait
+
+#### DriverFacade
+Fachada para rotinas relacionados a objetos do tipo WebDriver do Selenium. Seus métodos são estáticos.
+
+> métodos
+
+* switch_to_frame
+
+Modifica o foco de um WebDriver para um determinado frame
+
+* switch_to_parent
+
+Modifica o foco de um WebDriver para o frame "pai" do atual
+
+#### LocatingFacade
+Fachada para rotinas que tem objetivo encontrar elementos de uma página web usando Selenium. Seus métodos são estáticos.
+
+> métodos
+
+* find_element
+
+Encontra um determinado elemento na página ou em uma secção da página
+
+* get_children
+
+Encontra os elementos filhos de uma secção da página
+
+#### ExceptionsFacade
+Fachada para o módulo selenium.common.exceptions do Selenium. Seus métodos são estáticos.
+
+> métodos
+* get_NoSuchElementException
+
+Retorna a exceção NoSuchElementException
+
+* get_TimeoutException
+
+Retorna a Exceção TimeoutException
