@@ -6,6 +6,8 @@
 
 > [Outro Códigos](outros-codigos)
 
+> 1. [facade](#facade)
+
 # Passos da Metodolgia
 ## Seleção
 ### Selection - Pt 1
@@ -40,6 +42,9 @@ cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs dispoí
 ## facade
 ### classes
 #### SeleniumFacade
+~~~python
+class SeleniumFacade
+~~~
 Fachada para rotinas do Selenium. Seus métodos são estáticos.
 
 > métodos
@@ -61,6 +66,9 @@ Finaliza o WebDriver
 Clica em um botão disponível na página
 
 #### WebDriverWaitFacade
+~~~python
+class WebDriverWaitFacade
+~~~
 Fachada para rotinas relacionados a objetos do tipo WebDriverWait do Selenium. Seus métodos são estáticos.
 
 > métodos
@@ -77,6 +85,9 @@ Para a executação até um determinado elemento esteja disponível para clicar 
 Para a executação até um determinado elemento esteja visível ou estoure o tempo definido na instância de WebDriverWait
 
 #### DriverFacade
+~~~python
+class DriverFacade
+~~~
 Fachada para rotinas relacionados a objetos do tipo WebDriver do Selenium. Seus métodos são estáticos.
 
 > métodos
@@ -90,6 +101,9 @@ Modifica o foco de um WebDriver para um determinado frame
 Modifica o foco de um WebDriver para o frame "pai" do atual
 
 #### LocatingFacade
+~~~python
+class LocatingFacade
+~~~
 Fachada para rotinas que tem objetivo encontrar elementos de uma página web usando Selenium. Seus métodos são estáticos.
 
 > métodos
@@ -103,6 +117,9 @@ Encontra um determinado elemento na página ou em uma secção da página
 Encontra os elementos filhos de uma secção da página
 
 #### ExceptionsFacade
+~~~python
+class ExceptionsFacade
+~~~
 Fachada para o módulo selenium.common.exceptions do Selenium. Seus métodos são estáticos.
 
 > métodos
