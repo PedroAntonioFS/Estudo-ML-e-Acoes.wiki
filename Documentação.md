@@ -50,19 +50,31 @@ Fachada para rotinas do Selenium. Seus métodos são estáticos.
 > métodos
 		
 * open_with_firefox
-
+~~~python
+@staticmethod
+def open_with_firefox(driver_path='C:\Windows')
+~~~
 Cria uma WebDriver para o navegador Firefox, além de especificar "--headless" nas opções.
 
 * get
-
+~~~python
+@staticmethod
+def get(driver, url)
+~~~
 Usa o WebDriver para acessar um determinado URL
 		
 * close
-
+~~~python
+@staticmethod
+def close(driver)
+~~~
 Finaliza o WebDriver
 
 * click_button
-
+~~~python
+@staticmethod
+def click_button(section, xpath)
+~~~
 Clica em um botão disponível na página
 
 #### WebDriverWaitFacade
@@ -73,15 +85,24 @@ Fachada para rotinas relacionados a objetos do tipo WebDriverWait do Selenium. S
 
 > métodos
 * setup
-
+~~~python
+@staticmethod
+def setup(driver, time)
+~~~
 Inicializa um instância da classe WebDriverWait
 
 * wait_until_clickable
-
+~~~python
+@staticmethod
+def wait_until_clickable(wait, xpath)
+~~~
 Para a executação até um determinado elemento esteja disponível para clicar ou estoure o tempo definido na instância de WebDriverWait
 
 * wait_until_visible
-
+~~~python
+@staticmethod
+def wait_until_visible(wait, xpath)
+~~~
 Para a executação até um determinado elemento esteja visível ou estoure o tempo definido na instância de WebDriverWait
 
 #### DriverFacade
@@ -93,11 +114,17 @@ Fachada para rotinas relacionados a objetos do tipo WebDriver do Selenium. Seus 
 > métodos
 
 * switch_to_frame
-
+~~~python
+@staticmethod
+def switch_to_frame(driver, xpath)
+~~~
 Modifica o foco de um WebDriver para um determinado frame
 
 * switch_to_parent
-
+~~~python
+@staticmethod
+def switch_to_parent(driver)
+~~~
 Modifica o foco de um WebDriver para o frame "pai" do atual
 
 #### LocatingFacade
@@ -109,11 +136,17 @@ Fachada para rotinas que tem objetivo encontrar elementos de uma página web usa
 > métodos
 
 * find_element
-
+~~~python
+@staticmethod
+def find_element(section, xpath)
+~~~
 Encontra um determinado elemento na página ou em uma secção da página
 
 * get_children
-
+~~~python
+@staticmethod
+def get_children(section)
+~~~
 Encontra os elementos filhos de uma secção da página
 
 #### ExceptionsFacade
@@ -123,10 +156,17 @@ class ExceptionsFacade
 Fachada para o módulo selenium.common.exceptions do Selenium. Seus métodos são estáticos.
 
 > métodos
-* get_NoSuchElementException
 
+* get_NoSuchElementException
+~~~python
+@staticmethod
+def get_NoSuchElementException()
+~~~
 Retorna a exceção NoSuchElementException
 
 * get_TimeoutException
-
+~~~python
+@staticmethod
+def get_TimeoutException()
+~~~
 Retorna a Exceção TimeoutException
