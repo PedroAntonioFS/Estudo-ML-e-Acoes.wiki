@@ -273,7 +273,7 @@ class MarketDataMiner
 ~~~
 Template base (Interface) para classes que coletam dados de páginas web
 
-> Métodos
+> métodos
 
 * setup
 ~~~python
@@ -317,7 +317,7 @@ class StatusInvestScraper(MarketDataMiner)
 ~~~
 Template baseado em MarketDataMiner para coleta de dados fundamentalistas no website Status Invest
 
-> Métodos
+> métodos
 
 * setup
 ~~~python
@@ -372,7 +372,7 @@ class YahooFinanceScraper(MarketDataMiner)
 ~~~
 Template baseado em MarketDataMiner para coleta de cotações históricas no website Yahoo Finance.
 
-> Métodos
+> métodos
 
 * setup
 ~~~python
