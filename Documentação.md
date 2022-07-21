@@ -72,6 +72,12 @@ WebDriver|Para acesso usando Firefox
 def get(driver, url)
 ~~~
 Usa o WebDriver para acessar um determinado URL
+
+Parâmetros
+nome  |descrição                           |tipo
+------|------------------------------------|----
+driver|WebDriver para acesso usando Firefox|WebDriver
+url   |Endereço URL da página desejada     |string
 		
 * close
 ~~~python
@@ -80,12 +86,23 @@ def close(driver)
 ~~~
 Finaliza o WebDriver
 
+Parâmetros
+nome  |descrição                           |tipo
+------|------------------------------------|----
+driver|WebDriver para acesso usando Firefox|WebDriver
+
 * click_button
 ~~~python
 @staticmethod
 def click_button(section, xpath)
 ~~~
 Clica em um botão disponível na página
+
+Parâmetros
+nome       |descrição                                   |tipo
+-------|--------------------------------------------|----
+section|Segmento que contém o elemento a ser clicado|WebDriver/WebElement
+xpath  |Xpath do elemento a ser clicado             |string
 
 #### WebDriverWaitFacade
 ~~~python
@@ -101,6 +118,17 @@ def setup(driver, time)
 ~~~
 Inicializa um instância da classe WebDriverWait
 
+Parâmetros
+nome       |descrição                                    |tipo
+------|--------------------------------------------------|----
+driver|WebDriver para acesso usando Firefox              |WebDriver
+time  |Tempo de espera (em segundos) até ocorrer Time out|string
+
+Retorna
+tipo         |descrição
+-------------|---------
+WebDriverWait|Para execução de um período de espera baseado em um regra
+
 * wait_until_clickable
 ~~~python
 @staticmethod
@@ -108,12 +136,24 @@ def wait_until_clickable(wait, xpath)
 ~~~
 Para a executação até um determinado elemento esteja disponível para clicar ou estoure o tempo definido na instância de WebDriverWait
 
+Parâmetros
+nome       |descrição                                                        |tipo
+-----|-----------------------------------------------------------------------|----
+wait |WebDriverWait para execução de um período de espera baseado em um regra|WebDriverWait
+xpath|Xpath do elemento a ser clicado                                        |string
+
 * wait_until_visible
 ~~~python
 @staticmethod
 def wait_until_visible(wait, xpath)
 ~~~
 Para a executação até um determinado elemento esteja visível ou estoure o tempo definido na instância de WebDriverWait
+
+Parâmetros
+nome       |descrição                                                        |tipo
+-----|-----------------------------------------------------------------------|----
+wait |WebDriverWait para execução de um período de espera baseado em um regra|WebDriverWait
+xpath|Xpath do elemento a ser visualizado                                    |string
 
 #### DriverFacade
 ~~~python
@@ -130,12 +170,23 @@ def switch_to_frame(driver, xpath)
 ~~~
 Modifica o foco de um WebDriver para um determinado frame
 
+Parâmetros
+nome       |descrição                      |tipo
+------|------------------------------------|----
+driver|WebDriver para acesso usando Firefox|WebDriver
+xpath |Xpath do frame                      |string
+
 * switch_to_parent
 ~~~python
 @staticmethod
 def switch_to_parent(driver)
 ~~~
 Modifica o foco de um WebDriver para o frame "pai" do atual
+
+Parâmetros
+nome       |descrição                      |tipo
+------|------------------------------------|----
+driver|WebDriver para acesso usando Firefox|WebDriver
 
 #### LocatingFacade
 ~~~python
@@ -152,12 +203,33 @@ def find_element(section, xpath)
 ~~~
 Encontra um determinado elemento na página ou em uma secção da página
 
+Parâmetros
+nome       |descrição                        |tipo
+-------|-------------------------------------|----
+section|Seção que contém o elemento procurado|WebDriver/WebElement
+xpath  |Xpath do elemento procurado          |string
+
+Retorna
+tipo      |descrição
+----------|---------
+WebElement|O elemento procurado
+
 * get_children
 ~~~python
 @staticmethod
 def get_children(section)
 ~~~
 Encontra os elementos filhos de uma secção da página
+
+Parâmetros
+nome   |descrição                              |tipo
+-------|---------------------------------------|----
+section|Seção que contém o elementos procurados|WebDriver/WebElement
+
+Retorna
+tipo|descrição
+----|---------
+list|A lista dos elementos filhos
 
 #### ExceptionsFacade
 ~~~python
@@ -174,9 +246,19 @@ def get_NoSuchElementException()
 ~~~
 Retorna a exceção NoSuchElementException
 
+Retorna
+tipo |descrição
+-----|---------
+Class|NoSuchElementException
+
 * get_TimeoutException
 ~~~python
 @staticmethod
 def get_TimeoutException()
 ~~~
 Retorna a Exceção TimeoutException
+
+Retorna
+tipo |descrição
+-----|---------
+Class|TimeoutException
