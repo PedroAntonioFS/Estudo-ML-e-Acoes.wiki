@@ -4,9 +4,11 @@
 
 > 1. [Seleção](#seleção)
 
-> [Outro Códigos](outros-codigos)
+> [Outros Códigos](outros-codigos)
 
 > 1. [facade](#facade)
+
+>2. [utils](#utils)
 
 # Passos da Metodolgia
 ## Seleção
@@ -262,3 +264,85 @@ Retorna
 tipo |descrição
 -----|---------
 Class|TimeoutException
+
+## utils
+### classes
+#### MarketDataMiner
+Template base (Interface) para classes que coletam dados de páginas web
+
+> Métodos
+
+* setup
+~~~python
+~~~
+Acessa uma página dado um url.
+
+* mine
+~~~python
+~~~
+Coleta os dados de uma página web. Deve ser implementado pela classe herdeira.
+
+* get_data
+~~~python
+~~~
+Método central para a coleta de dados, deve ser implementado pela classe herdeira.
+
+* close
+~~~python
+~~~
+Fianliza a coleta.
+
+#### StatusInvestScraper
+Template baseado em MarketDataMiner para coleta de dados fundamentalistas no website Status Invest
+
+> Métodos
+
+* setup
+~~~python
+~~~
+Acessa uma página da StatusInvest e realiza alguns passos inciais para viabilizar a extração: Fechar popups, anúncios etc.
+
+* mine
+~~~python
+~~~
+coleta os dados fundamentalistas de uma Ação ou Bdr.
+
+* convert
+~~~python
+~~~
+Converte os dados coletados do formato de dicionário para um DataFrame da biblioteca Pandas.
+
+* get_data
+~~~python
+~~~
+Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, os dados são coletados e convertidos.
+
+#### YahooFinanceScraper
+Template baseado em MarketDataMiner para coleta de cotações históricas no website Yahoo Finance.
+
+> Métodos
+
+* setup
+~~~python
+~~~
+Acessa uma página da Yahoo Finance e realiza alguns passos inciais para viabilizar a extração: Fechar popups, anúncios etc.
+
+* mine
+~~~python
+~~~
+Coleta as cotações históricas de uma Ação ou Bdr. Os dados são baixados em um arquivo CSV.
+
+* read_archive
+~~~python
+~~~
+Lê o arquivo CSV baixado com os dados das cotações.
+
+* delete_archive
+~~~python
+~~~
+Apaga o arquivo CSV baixado com os dados das cotações.
+
+* get_data
+~~~python
+~~~
+Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, o arquivo é lido e apagado.
