@@ -311,7 +311,7 @@ def close(self)
 Finaliza a coleta.
 
 #### StatusInvestScraper
-Extende [utils.MarketDataMiner](#MarketDataMiner)
+Extende: [utils.MarketDataMiner](#MarketDataMiner)
 ~~~python
 class StatusInvestScraper(MarketDataMiner)
 ~~~
@@ -366,6 +366,10 @@ tipo     |descrição
 DataFrame|Os dados fudametalistas coletados. Ex. D.Y, P/L, EV/EBITDA etc.
 
 #### YahooFinanceScraper
+Extende: [utils.MarketDataMiner](#MarketDataMiner)
+~~~python
+class YahooFinanceScraper(MarketDataMiner)
+~~~
 Template baseado em MarketDataMiner para coleta de cotações históricas no website Yahoo Finance.
 
 > Métodos
