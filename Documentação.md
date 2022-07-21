@@ -48,13 +48,23 @@ class SeleniumFacade
 Fachada para rotinas do Selenium. Seus métodos são estáticos.
 
 > métodos
-		
+
 * open_with_firefox
 ~~~python
 @staticmethod
 def open_with_firefox(driver_path='C:\Windows')
 ~~~
 Cria uma WebDriver para o navegador Firefox, além de especificar "--headless" nas opções.
+
+Parâmetros
+nome       |descrição                                        |tipo
+-----------|-------------------------------------------------|----
+driver_path|Diretório que contém o executável geckodriver.exe|string
+
+Retorna
+tipo     |descrição
+---------|---------
+WebDriver|Para acesso usando Firefox
 
 * get
 ~~~python
