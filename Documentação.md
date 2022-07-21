@@ -358,7 +358,12 @@ def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
 Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, os dados são coletados e convertidos.
 
-[Parâmetros](#MarketDataMiner#get_data)
+Parâmetros: [Ver MarketDataMiner](#MarketDataMiner)
+
+Retorna
+tipo     |descrição
+---------|---------
+DataFrame|Os dados fudametalistas coletados. Ex. D.Y, P/L, EV/EBITDA etc.
 
 #### YahooFinanceScraper
 Template baseado em MarketDataMiner para coleta de cotações históricas no website Yahoo Finance.
@@ -383,14 +388,36 @@ def read_archive(self, ticker)
 ~~~
 Lê o arquivo CSV baixado com os dados das cotações.
 
+Parâmetros
+nome  |descrição                    |tipo
+------|-----------------------------|----
+ticker|O Ticker do Ativo na Bovespa|string
+
+Retorna
+tipo     |descrição
+---------|---------
+DataFrame|Os dados  coletados das cotações históricas
+
 * delete_archive
 ~~~python
 def delete_archive(self, ticker)
 ~~~
 Apaga o arquivo CSV baixado com os dados das cotações.
 
+Parâmetros
+nome  |descrição                    |tipo
+------|-----------------------------|----
+ticker|O Ticker do Ativo na Bovespa|string
+
 * get_data
 ~~~python
 def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
 Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, o arquivo é lido e apagado.
+
+Parâmetros: [Ver MarketDataMiner](#MarketDataMiner)
+
+Retorna
+tipo     |descrição
+---------|---------
+DataFrame|Os dados  coletados das cotações históricas
