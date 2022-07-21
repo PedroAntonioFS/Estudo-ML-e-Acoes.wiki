@@ -268,54 +268,97 @@ Class|TimeoutException
 ## utils
 ### classes
 #### MarketDataMiner
+~~~python
+class MarketDataMiner
+~~~
 Template base (Interface) para classes que coletam dados de páginas web
 
 > Métodos
 
 * setup
 ~~~python
+def setup(self)
 ~~~
 Acessa uma página dado um url.
 
 * mine
 ~~~python
+def mine(self)
 ~~~
 Coleta os dados de uma página web. Deve ser implementado pela classe herdeira.
 
 * get_data
 ~~~python
+def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
 Método central para a coleta de dados, deve ser implementado pela classe herdeira.
 
+Parâmetros
+nome   |descrição                                                    |tipo
+---------|-------------------------------------------------------------|----
+section  |Qual o tipo ou classe do ativo na bolsa. Ex: Ação, Bdr, FII* |string
+ticker   |O Ticker do Ativo na Bovespa*                                |string
+from_date|A data incial do período a ser considerado                   |string
+to_date  |A data  final do período a ser considerado                   |string
+interval |O intervalo entre os registros*                              |string
+
+*OBS: Deve-se garantir que os valores passados formam um url válido no Website.
+
 * close
 ~~~python
+def close(self)
 ~~~
-Fianliza a coleta.
+Finaliza a coleta.
 
 #### StatusInvestScraper
+Extende [utils.MarketDataMiner](#MarketDataMiner)
+~~~python
+class StatusInvestScraper(MarketDataMiner)
+~~~
 Template baseado em MarketDataMiner para coleta de dados fundamentalistas no website Status Invest
 
 > Métodos
 
 * setup
 ~~~python
+def setup(self)
 ~~~
 Acessa uma página da StatusInvest e realiza alguns passos inciais para viabilizar a extração: Fechar popups, anúncios etc.
 
 * mine
 ~~~python
+def mine(self)
 ~~~
 coleta os dados fundamentalistas de uma Ação ou Bdr.
 
+Retorna
+tipo|descrição
+----|---------
+Dict|Os dados fudametalistas coletados. Ex.: D.Y, P/L, EV/EBITDA etc.
+
 * convert
 ~~~python
+def convert(self, data)
 ~~~
 Converte os dados coletados do formato de dicionário para um DataFrame da biblioteca Pandas.
 
+Parâmetros
+nome|descrição                                                      |tipo
+----|---------------------------------------------------------------|----
+data|Os dados fudametalistas coletados. Ex. D.Y, P/L, EV/EBITDA etc.|Dict
+
+Retorna
+tipo     |descrição
+---------|---------
+DataFrame|Os mesmos dados, mas em outro formato
+
 * get_data
 ~~~python
+def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
 Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, os dados são coletados e convertidos.
+
+[Parâmetros](#MarketDataMiner)
 
 #### YahooFinanceScraper
 Template baseado em MarketDataMiner para coleta de cotações históricas no website Yahoo Finance.
@@ -324,25 +367,30 @@ Template baseado em MarketDataMiner para coleta de cotações históricas no web
 
 * setup
 ~~~python
+def setup(self)
 ~~~
 Acessa uma página da Yahoo Finance e realiza alguns passos inciais para viabilizar a extração: Fechar popups, anúncios etc.
 
 * mine
 ~~~python
+def mine(self)
 ~~~
 Coleta as cotações históricas de uma Ação ou Bdr. Os dados são baixados em um arquivo CSV.
 
 * read_archive
 ~~~python
+def read_archive(self, ticker)
 ~~~
 Lê o arquivo CSV baixado com os dados das cotações.
 
 * delete_archive
 ~~~python
+def delete_archive(self, ticker)
 ~~~
 Apaga o arquivo CSV baixado com os dados das cotações.
 
 * get_data
 ~~~python
+def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
 Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, o arquivo é lido e apagado.
