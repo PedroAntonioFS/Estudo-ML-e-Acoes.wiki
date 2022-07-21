@@ -13,12 +13,12 @@
 # Passos da Metodolgia
 ## Seleção
 ### Selection - Pt 1
-A partir dos ativos fornecidos, um algoritmo foi aplicado para coletar dados fudamentalistas do website Status Invest.
+A partir dos ativos fornecidos, um algoritmo foi aplicado para coletar dados fundamentalistas do website Status Invest.
 
 Arquivos de entrada
 nome                |descrição                                                          |
 --------------------|-------------------------------------------------------------------|
-Tickers_Bovespa.xlsx|Contém Tickers de Ações e Bdrs possívelmente disponíveis na Bovespa|
+Tickers_Bovespa.xlsx|Contém Tickers de Ações e Bdrs possivelmente disponíveis na Bovespa|
 
 
 Arquivos de saída
@@ -28,17 +28,17 @@ dados_fudamentalistas.csv|Contém dados fundamentalistas de Ações e Bdrs dispo
 dados_intermediarios.csv |Contém os mesmos dados de Tickers_Bovespa.xlsx, porém formatados em uma tabela bidimensional|
 
 ### Selection - Pt 2
-A partir dos ativos fornecidos, um algoritmo foram aplicadas para coletar cotações históricas do website Yahoo Finance.
+A partir dos ativos fornecidos, um algoritmo foi aplicada para coletar cotações históricas do website Yahoo Finance.
 
 Arquivos de entrada
 nome                     |descrição                                                                                               |
 ------------------------|---------------------------------------------------------------------------------------------------------|
-dados_intermediarios.csv|Contém Tickers de Ações e Bdrs possívelmente disponíveis na Bovespa dispostos em uma tabela bidimensional|
+dados_intermediarios.csv|Contém Tickers de Ações e Bdrs possivelmente disponíveis na Bovespa dispostos em uma tabela bidimensional|
 
 Arquivos de saída
 nome                   |descrição                                                       |
 -----------------------|----------------------------------------------------------------|
-cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs dispoíveis na Bovespa|
+cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs disponíveis na Bovespa|
 
 # Outros Códigos
 ## facade
@@ -121,10 +121,10 @@ def setup(driver, time)
 Inicializa um instância da classe WebDriverWait
 
 Parâmetros
-nome       |descrição                                    |tipo
-------|--------------------------------------------------|----
-driver|WebDriver para acesso usando Firefox              |WebDriver
-time  |Tempo de espera (em segundos) até ocorrer Time out|string
+nome       |descrição                                      |tipo
+------|----------------------------------------------------|----
+driver|WebDriver para acesso usando Firefox                |WebDriver
+time  |Tempo limite de espera (em segundos) para a execução|string
 
 Retorna
 tipo         |descrição
@@ -136,7 +136,7 @@ WebDriverWait|Para execução de um período de espera baseado em um regra
 @staticmethod
 def wait_until_clickable(wait, xpath)
 ~~~
-Para a executação até um determinado elemento esteja disponível para clicar ou estoure o tempo definido na instância de WebDriverWait
+Para a execução até um determinado elemento esteja disponível para clicar ou estoure o tempo definido na instância de WebDriverWait
 
 Parâmetros
 nome       |descrição                                                        |tipo
@@ -149,7 +149,7 @@ xpath|Xpath do elemento a ser clicado                                        |st
 @staticmethod
 def wait_until_visible(wait, xpath)
 ~~~
-Para a executação até um determinado elemento esteja visível ou estoure o tempo definido na instância de WebDriverWait
+Para a execução até um determinado elemento esteja visível ou estoure o tempo definido na instância de WebDriverWait
 
 Parâmetros
 nome       |descrição                                                        |tipo
@@ -203,7 +203,7 @@ Fachada para rotinas que tem objetivo encontrar elementos de uma página web usa
 @staticmethod
 def find_element(section, xpath)
 ~~~
-Encontra um determinado elemento na página ou em uma secção da página
+Encontra um determinado elemento na página ou em uma seção da página
 
 Parâmetros
 nome       |descrição                        |tipo
@@ -221,7 +221,7 @@ WebElement|O elemento procurado
 @staticmethod
 def get_children(section)
 ~~~
-Encontra os elementos filhos de uma secção da página
+Encontra os elementos filhos de uma seção da página
 
 Parâmetros
 nome   |descrição                              |tipo
@@ -271,7 +271,7 @@ Class|TimeoutException
 ~~~python
 class MarketDataMiner
 ~~~
-Template base (Interface) para classes que coletam dados de páginas web
+Template base para classes que coletam dados de páginas web
 
 > métodos
 
@@ -329,12 +329,12 @@ Acessa uma página da StatusInvest e realiza alguns passos inciais para viabiliz
 ~~~python
 def mine(self)
 ~~~
-coleta os dados fundamentalistas de uma Ação ou Bdr.
+Coleta os dados fundamentalistas de uma Ação ou Bdr.
 
 Retorna
 tipo|descrição
 ----|---------
-Dict|Os dados fudametalistas coletados. Ex.: D.Y, P/L, EV/EBITDA etc.
+dict|Os dados fudametalistas coletados. Ex.: D.Y, P/L, EV/EBITDA etc.
 
 * convert
 ~~~python
@@ -345,18 +345,18 @@ Converte os dados coletados do formato de dicionário para um DataFrame da bibli
 Parâmetros
 nome|descrição                                                      |tipo
 ----|---------------------------------------------------------------|----
-data|Os dados fudametalistas coletados. Ex. D.Y, P/L, EV/EBITDA etc.|Dict
+data|Os dados fudametalistas coletados. Ex. D.Y, P/L, EV/EBITDA etc.|dict
 
 Retorna
 tipo     |descrição
 ---------|---------
-DataFrame|Os mesmos dados, mas em outro formato
+DataFrame|Os mesmos dados, mas formatados em uma tabela bidimensional
 
 * get_data
 ~~~python
 def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
-Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, os dados são coletados e convertidos.
+Método central para a coleta de dados. Aqui a URL é calculada e utilizada para acessar a página, os dados são coletados e convertidos.
 
 Parâmetros: [Ver MarketDataMiner](#MarketDataMiner)
 
@@ -384,13 +384,13 @@ Acessa uma página da Yahoo Finance e realiza alguns passos inciais para viabili
 ~~~python
 def mine(self)
 ~~~
-Coleta as cotações históricas de uma Ação ou Bdr. Os dados são baixados em um arquivo CSV.
+Coleta as cotações históricas de uma Ação ou Bdr. Os dados são baixados em um arquivo Excel.
 
 * read_archive
 ~~~python
 def read_archive(self, ticker)
 ~~~
-Lê o arquivo CSV baixado com os dados das cotações.
+Lê o arquivo Excel baixado com os dados das cotações.
 
 Parâmetros
 nome  |descrição                    |tipo
@@ -406,7 +406,7 @@ DataFrame|Os dados  coletados das cotações históricas
 ~~~python
 def delete_archive(self, ticker)
 ~~~
-Apaga o arquivo CSV baixado com os dados das cotações.
+Apaga o arquivo Excel baixado com os dados das cotações.
 
 Parâmetros
 nome  |descrição                    |tipo
@@ -417,7 +417,7 @@ ticker|O Ticker do Ativo na Bovespa|string
 ~~~python
 def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
-Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, o arquivo é lido e apagado.
+Método central para a coleta de dados. Aqui a URL é calculada e utilizada para acessar a página, o arquivo é lido e apagado.
 
 Parâmetros: [Ver MarketDataMiner](#MarketDataMiner)
 
