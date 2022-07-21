@@ -2,7 +2,7 @@ Bem vindo a Wiki do Estudo-ML-e-Acoes!
 
 Trata-se de um estudo pessoal sobre a utilização de técnicas de aprendizado de máquina sobre ativos disponíveis na bolsa de valores de São Paulo.
 
-**Wiki em construção**
+### **Wiki em construção**
 
 # Glossário
 
