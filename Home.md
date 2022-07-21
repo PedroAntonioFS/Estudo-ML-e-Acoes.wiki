@@ -6,6 +6,6 @@ Trata-se de um estudo pessoal sobre a utilização de técnicas de aprendizado d
 
 # Glossário
 
-[Metodologia]()
+[Metodologia](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/wiki/Metodologia)
 
 [Documentação](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/wiki/Documenta%C3%A7%C3%A3o)
