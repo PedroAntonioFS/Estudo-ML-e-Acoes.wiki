@@ -358,7 +358,7 @@ def get_data(self, stock_type, ticker, from_date, to_date, interval)
 ~~~
 Método central para a coleta de dados. Aqui a URL é calculada e utilizada com setup, os dados são coletados e convertidos.
 
-[Parâmetros](#MarketDataMiner)
+[Parâmetros](#MarketDataMiner#get_data)
 
 #### YahooFinanceScraper
 Template baseado em MarketDataMiner para coleta de cotações históricas no website Yahoo Finance.
