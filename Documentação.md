@@ -14,6 +14,7 @@
 ## Seleção
 ### Selection - Pt 1
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Selection%20-%20Pt%201.ipynb)
+
 A partir dos ativos fornecidos, um algoritmo foi aplicado para coletar dados fundamentalistas do website Status Invest.
 
 Arquivos de entrada
@@ -30,6 +31,7 @@ dados_intermediarios.csv |Contém os mesmos dados de Tickers_Bovespa.xlsx, poré
 
 ### Selection - Pt 2
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Selection%20-%20Pt%202.ipynb)
+
 A partir dos ativos fornecidos, um algoritmo foi aplicada para coletar cotações históricas do website Yahoo Finance.
 
 Arquivos de entrada
@@ -45,6 +47,7 @@ cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs dispon�
 ## Pré-processamento
 ### Preprocessing
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Preprocessing.ipynb)
+
 Nas rotinas foram aplicadas: 
 1. A colunas com valores númericos que estavam em formato _object_ foram convertidos em _float64_ ou _int64_;
 2. A coluna "Date" foi convertido do formato _object_ para _datetime64_;
