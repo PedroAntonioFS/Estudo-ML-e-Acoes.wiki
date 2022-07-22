@@ -13,6 +13,7 @@
 # Passos da Metodolgia
 ## Seleção
 ### Selection - Pt 1
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Selection%20-%20Pt%201.ipynb)
 A partir dos ativos fornecidos, um algoritmo foi aplicado para coletar dados fundamentalistas do website Status Invest.
 
 Arquivos de entrada
@@ -28,6 +29,7 @@ dados_fudamentalistas.csv|Contém dados fundamentalistas de Ações e Bdrs dispo
 dados_intermediarios.csv |Contém os mesmos dados de Tickers_Bovespa.xlsx, porém formatados em uma tabela bidimensional|
 
 ### Selection - Pt 2
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Selection%20-%20Pt%202.ipynb)
 A partir dos ativos fornecidos, um algoritmo foi aplicada para coletar cotações históricas do website Yahoo Finance.
 
 Arquivos de entrada
@@ -40,8 +42,31 @@ nome                   |descrição                                             
 -----------------------|----------------------------------------------------------------|
 cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs disponíveis na Bovespa|
 
+## Pré-processamento
+### Preprocessing
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Preprocessing.ipynb)
+Nas rotinas foram aplicadas: 
+1. A colunas com valores númericos que estavam em formato _object_ foram convertidos em _float64_ ou _int64_;
+2. A coluna "Date" foi convertido do formato _object_ para _datetime64_;
+3. Registros com mais de 50% de valores nulos foram removidos;
+4. Colunas com mais de 50% de valores nulos foram removidos;
+5. Demais valores nulos remanescentes foram preenchidos com a média por coluna.
+
+Arquivos de entrada
+nome                    |descrição                                                                                                |
+------------------------|---------------------------------------------------------------------------------------------------------|
+dados_intermediarios.csv|Contém Tickers de Ações e Bdrs possivelmente disponíveis na Bovespa dispostos em uma tabela bidimensional|
+cotacoes_historicas.csv |Contém cotações históricas de Ações e Bdrs disponíveis na Bovespa                                        |
+
+Arquivos de saída
+nome                       |descrição                                        |
+---------------------------|-------------------------------------------------|
+preprocessing_result_CH.csv|Contém base de cotações históricas pré-processada|
+preprocessing_result_DF.csv|Contém os dados fundamentalistas pré-processados |
+
 # Outros Códigos
 ## facade
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/facade.py)
 ### classes
 #### SeleniumFacade
 ~~~python
@@ -266,6 +291,7 @@ tipo |descrição
 Class|TimeoutException
 
 ## utils
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/utils.py)
 ### classes
 #### MarketDataMiner
 ~~~python
