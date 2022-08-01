@@ -10,7 +10,7 @@
 
 >2. [utils](#utils)
 
-# Passos da Metodolgia
+# Passos da Metodologia
 ## Seleção
 ### Selection - Pt 1
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Selection%20-%20Pt%201.ipynb)
