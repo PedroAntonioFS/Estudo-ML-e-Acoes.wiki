@@ -1,6 +1,6 @@
 # Glossário
 
-> [Passos da Metodologia](#passos-da-metodolgia)
+> [Passos da Metodologia](#passos-da-metodologia)
 
 > 1. [Seleção](#seleção)
 
