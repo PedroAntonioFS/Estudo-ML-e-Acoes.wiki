@@ -48,7 +48,7 @@ cotacoes_historicas.csv|Contém cotações históricas de Ações e Bdrs dispon�
 ### Preprocessing
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Preprocessing.ipynb)
 
-Na algoritmo, foram aplicadas: 
+No algoritmo, foram aplicadas: 
 1. A colunas com valores númericos que estavam em formato _object_ foram convertidos em _float64_ ou _int64_;
 2. A coluna "Date" foi convertido do formato _object_ para _datetime64_;
 3. Registros com mais de 50% de valores nulos foram removidos;
@@ -72,7 +72,7 @@ preprocessing_result_DF.csv|Contém os dados fundamentalistas pré-processados  
 ### Transformation
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Transformation.ipynb)
 
-Na algoritmo, foram aplicadas:
+No algoritmo, foram aplicadas:
 1. Remoção dos registros na base com dados fundamentalistas do ano de 2022;
 2. A base de dados com cotações históricas e a base com dados fundamentalistas foram mescladas;
 3. A base resultante do passo anterior foi mesclada com a cotação após 1 ano de cada registro de ação. Foram criadas outras bases com 2, 3, 4, 5 e 10  anos, mas ao final não houve registros com cotações após 10 anos;
