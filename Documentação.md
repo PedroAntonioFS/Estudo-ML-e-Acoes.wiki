@@ -4,13 +4,13 @@
 
 > 1. [Seleção](#seleção)
 
-> 2. [Pré-processamento](#pr%C3%A9-processamento)
+> 2. [Pré-processamento](#pré-processamento)
 
 > 3. [Transformação](#transformação)
 
 > 4. [Mineração](#mineração)
 
-> [Outros Códigos](#outros-c%C3%B3digos)
+> [Outros Códigos](#outros-códigos)
 
 > 1. [facade](#facade)
 
