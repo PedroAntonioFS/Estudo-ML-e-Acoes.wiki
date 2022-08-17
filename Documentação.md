@@ -10,7 +10,7 @@
 
 > 4. [Mineração](#mineração)
 
-> [Outros Códigos](##outros-c%C3%B3digos)
+> [Outros Códigos](#outros-c%C3%B3digos)
 
 > 1. [facade](#facade)
 
