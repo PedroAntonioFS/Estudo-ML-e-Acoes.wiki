@@ -4,7 +4,7 @@
 
 > 1. [Seleção](#seleção)
 
-> 2. [Pré-processamento](#pre-processamento)
+> 2. [Pré-processamento](#pr%C3%A9-processamento)
 
 > 3. [Transformação](#transformação)
 
