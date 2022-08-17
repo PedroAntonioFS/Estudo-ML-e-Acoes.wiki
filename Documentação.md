@@ -75,7 +75,7 @@ preprocessing_result_DF.csv|Contém os dados fundamentalistas pré-processados  
 No algoritmo, foram aplicadas:
 1. Remoção dos registros na base com dados fundamentalistas do ano de 2022;
 2. A base de dados com cotações históricas e a base com dados fundamentalistas foram mescladas;
-3. A base resultante do passo anterior foi mesclada com a cotação após 1 ano de cada registro de ação. Foram criadas outras bases com 2, 3, 4, 5 e 10  anos, mas ao final não houve registros com cotações após 10 anos;
+3. A base resultante do passo anterior foi mesclada com a cotação após 1 ano de cada registro de ação. Foram criadas outras bases com 2, 3, 4, 5 e 10  anos, mas ao final não houve registros com cotações após 10 anos. Uma única formada pela união de todas também foi criada;
 4. Foi mantido apenas 1 registro para cada combinação única de ticker e ano. Os registros com o menor mês de cada ano contém os valores mantidos;
 5. Colunas "Year", "Month" e "Ticker" foram removidas;
 6. "Tipo" foi utilizada para criar 2 colunas com valores '0' ou '1' baseado nos possíveis valores desse atributo, "acoes" ou "bdr". Em seguida, foi removida.
@@ -87,13 +87,41 @@ preprocessing_result_CH.csv|Contém a base de cotações históricas pré-proces
 preprocessing_result_DF.csv|Contém os dados fundamentalistas pré-processados   |
 
 Arquivos de saída
-nome                               |descrição                                                                                    |
------------------------------------|---------------------------------------------------------------------------------------------|
-transformation_result_1_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano|
-transformation_result_2_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 ano|
-transformation_result_3_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 ano|
-transformation_result_4_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 ano|
-transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 ano|
+nome                               |descrição                                                                                                  |
+-----------------------------------|-----------------------------------------------------------------------------------------------------------|
+transformation_result_SD.csv       |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5 anos|
+transformation_result_1_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano              |
+transformation_result_2_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 anos             |
+transformation_result_3_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 anos             |
+transformation_result_4_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 anos             |
+transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 anos             |
+
+## Mineração
+## Data Mining - Supervised Learning
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Data%20Mining%20-%20Supervised%20Learning.ipynb)
+
+Contém a aplicação do algoritmo Árvore de Decisão em conjuntos com uma validação cruzada e uma seleção dos atributos mais significativos.
+
+Arquivos de entrada
+nome                               |descrição                                                                                                  |
+-----------------------------------|-----------------------------------------------------------------------------------------------------------|
+transformation_result_SD.csv       |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5 anos|
+transformation_result_1_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano              |
+transformation_result_2_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 anos             |
+transformation_result_3_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 anos             |
+transformation_result_4_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 anos             |
+transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 anos             |
+
+
+Arquivos de saída
+nome       |descrição                                                                                                                               |
+-----------|----------------------------------------------------------------------------------------------------------------------------------------|
+tree.jpeg  |Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 1, 2, 3, 4 e 5 anos|
+tree_1.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 1 ano              |
+tree_2.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 2 anos             |
+tree_3.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 3 anos             |
+tree_4.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 4 anos             |
+tree_5.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 5 anos             |
 
 # Outros Códigos
 ## facade
