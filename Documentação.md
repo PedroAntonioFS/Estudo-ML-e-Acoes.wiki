@@ -4,11 +4,17 @@
 
 > 1. [Seleção](#seleção)
 
+> 2. [Pré-processamento](#pre-processamento)
+
+> 3. [Transformação](#transformação)
+
+> 4. [Mineração](#mineração)
+
 > [Outros Códigos](outros-codigos)
 
 > 1. [facade](#facade)
 
->2. [utils](#utils)
+> 2. [utils](#utils)
 
 # Passos da Metodologia
 ## Seleção
@@ -100,7 +106,7 @@ transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas co
 ## Data Mining - Supervised Learning
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Data%20Mining%20-%20Supervised%20Learning.ipynb)
 
-Contém a aplicação do algoritmo Árvore de Decisão em conjuntos com uma validação cruzada e uma seleção dos atributos mais significativos.
+Contém a aplicação do algoritmo Árvore de Decisão em conjunto com uma validação cruzada e uma seleção dos atributos mais significativos.
 
 Arquivos de entrada
 nome                               |descrição                                                                                                  |
