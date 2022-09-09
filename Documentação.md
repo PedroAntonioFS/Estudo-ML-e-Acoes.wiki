@@ -122,12 +122,60 @@ transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas co
 Arquivos de saída
 nome       |descrição                                                                                                                               |
 -----------|----------------------------------------------------------------------------------------------------------------------------------------|
-tree.jpeg  |Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 1, 2, 3, 4 e 5 anos|
-tree_1.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 1 ano              |
-tree_2.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 2 anos             |
-tree_3.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 3 anos             |
-tree_4.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 4 anos             |
-tree_5.jpeg|Contém a representação gráfica da arvore de decisão obtida no treinamento com as contações correntes e cotações após 5 anos             |
+tree.jpeg  |Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 1, 2, 3, 4 e 5 anos|
+tree_1.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 1 ano              |
+tree_2.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 2 anos             |
+tree_3.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 3 anos             |
+tree_4.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 4 anos             |
+tree_5.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 5 anos             |
+
+## Data Mining - Unsupervised Learning
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Data%20Mining%20-%20Unsupervised%20Learning.ipynb)
+
+Contém a aplicação do algoritmo Árvore de Decisão em conjunto com uma validação cruzada e uma seleção dos atributos mais significativos.
+
+Arquivos de entrada
+nome                               |descrição                                                                                     |
+-----------------------------------|----------------------------------------------------------------------------------------------|
+transformation_result_1_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano |
+transformation_result_2_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 anos|
+transformation_result_3_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 anos|
+transformation_result_4_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 anos|
+transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 anos|
+
+
+Arquivos de saída
+nome                                |descrição                                                                                |
+------------------------------------|-----------------------------------------------------------------------------------------|
+Unsurpevised_plots/1_year_plt_1.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e P/L                            |
+Unsurpevised_plots/1_year_plt_2.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e P/VP                           |
+Unsurpevised_plots/1_year_plt_3.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e EV/EBITDA                      |
+Unsurpevised_plots/1_year_plt_4.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e EV/EBIT                        |
+Unsurpevised_plots/1_year_plt_5.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e P/EBIT                         |
+Unsurpevised_plots/1_year_plt_6.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e VPA                            |
+Unsurpevised_plots/1_year_plt_7.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e P/ATIVO                        |
+Unsurpevised_plots/1_year_plt_8.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e LPA                            |
+Unsurpevised_plots/1_year_plt_9.jpg |Contém o gráfico de dispersão com as cotação após 1 ano e P/SR                           |
+Unsurpevised_plots/1_year_plt_10.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e P/CAP.GIRO                     |
+Unsurpevised_plots/1_year_plt_11.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e P/ATIVO CIRC. LIQ.             |
+Unsurpevised_plots/1_year_plt_12.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e Dív. líquida/PL                |
+Unsurpevised_plots/1_year_plt_13.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e Dív. líquida/EBITDA            |
+Unsurpevised_plots/1_year_plt_14.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e Dív. líquida/EBIT              |
+Unsurpevised_plots/1_year_plt_15.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e PL/Ativos                      |
+Unsurpevised_plots/1_year_plt_16.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e Passivos/Ativos                |
+Unsurpevised_plots/1_year_plt_17.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e Liq. corrente                  |
+Unsurpevised_plots/1_year_plt_18.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e M. Bruta                       |
+Unsurpevised_plots/1_year_plt_19.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e M. EBITDA                      |
+Unsurpevised_plots/1_year_plt_20.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e M. EBIT                        |
+Unsurpevised_plots/1_year_plt_21.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e M. Líquida                     |
+Unsurpevised_plots/1_year_plt_22.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e ROE                            |
+Unsurpevised_plots/1_year_plt_23.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e ROA                            |
+Unsurpevised_plots/1_year_plt_24.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e ROIC                           |
+Unsurpevised_plots/1_year_plt_25.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e Giros ativos                   |
+Unsurpevised_plots/1_year_plt_26.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e CAGR Receitas 5 anos           |
+Unsurpevised_plots/1_year_plt_27.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e CAGR Lucros 5 anos             |
+Unsurpevised_plots/1_year_plt_28.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e indicação se o ativo é uma ação|
+Unsurpevised_plots/1_year_plt_29.jpg|Contém o gráfico de dispersão com as cotação após 1 ano e indicação se o ativo é um bdr  |
 
 # Outros Códigos
 ## facade
