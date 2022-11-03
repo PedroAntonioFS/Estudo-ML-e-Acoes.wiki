@@ -132,7 +132,7 @@ tree_5.jpeg|Contém a representação gráfica da árvore de decisão obtida no 
 ## Data Mining - Unsupervised Learning
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Data%20Mining%20-%20Unsupervised%20Learning.ipynb)
 
-Contém a aplicação do algoritmo Árvore de Decisão em conjunto com uma validação cruzada e uma seleção dos atributos mais significativos.
+Contém a aplicação do algoritmo KMeans.
 
 Arquivos de entrada
 nome                               |descrição                                                                                     |
@@ -292,6 +292,16 @@ Unsurpevised_plots/5_year_plt_26.jpg|Contém o gráfico de dispersão com as cot
 Unsurpevised_plots/5_year_plt_27.jpg|Contém o gráfico de dispersão com as cotação após 5 ano e CAGR Lucros 5 anos             |
 Unsurpevised_plots/5_year_plt_28.jpg|Contém o gráfico de dispersão com as cotação após 5 ano e indicação se o ativo é uma ação|
 Unsurpevised_plots/5_year_plt_29.jpg|Contém o gráfico de dispersão com as cotação após 5 ano e indicação se o ativo é um bdr  |
+
+## Data Mining - Deep Learning
+[source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Data%20Mining%20-%20Deep%20Learning.ipynb)
+
+Contém a aplicação de um algoritmo de rede neural.
+
+Arquivos de entrada
+nome                        |descrição                                                                                                  |
+----------------------------|-----------------------------------------------------------------------------------------------------------|
+transformation_result_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5 anos|
 
 # Outros Códigos
 ## facade
