@@ -84,7 +84,9 @@ No algoritmo, foram aplicadas:
 3. A base resultante do passo anterior foi mesclada com a cotação após 1 ano de cada registro de ação. Foram criadas outras bases com 2, 3, 4, 5 e 10  anos, mas ao final não houve registros com cotações após 10 anos. Uma única formada pela união de todas também foi criada;
 4. Foi mantido apenas 1 registro para cada combinação única de ticker e ano. Os registros com o menor mês de cada ano contém os valores mantidos;
 5. Colunas "Year", "Month" e "Ticker" foram removidas;
-6. "Tipo" foi utilizada para criar 2 colunas com valores '0' ou '1' baseado nos possíveis valores desse atributo, "acoes" ou "bdr". Em seguida, foi removida.
+6. "Tipo" foi utilizada para criar 2 colunas com valores '0' ou '1' baseado nos possíveis valores desse atributo, "acoes" ou "bdr". Em seguida, foi removida;
+7. Foi criado um atributo com seguinte valor: redimentos em X anos + 100%;
+8. O atributo citado foi discretiza.
 
 Arquivos de entrada
 nome                       |descrição                                          |
@@ -93,14 +95,26 @@ preprocessing_result_CH.csv|Contém a base de cotações históricas pré-proces
 preprocessing_result_DF.csv|Contém os dados fundamentalistas pré-processados   |
 
 Arquivos de saída
-nome                               |descrição                                                                                                  |
------------------------------------|-----------------------------------------------------------------------------------------------------------|
-transformation_result_SD.csv       |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5 anos|
-transformation_result_1_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano              |
-transformation_result_2_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 anos             |
-transformation_result_3_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 anos             |
-transformation_result_4_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 anos             |
-transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 anos             |
+nome                                    |descrição                                                                                               |
+----------------------------------------|--------------------------------------------------------------------------------------------------------|
+transformation_result_SD.csv            |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5
+                                         anos                                                                                                    |
+transformation_result_1_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano           |
+transformation_result_2_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 anos          |
+transformation_result_3_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 anos          |
+transformation_result_4_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 anos          |
+transformation_result_5_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 anos          |
+transformation_result_disc_SD.csv       |Contém os dados de transformation_result_SD.csv, porém com uma discretização sobre o redimento calculado|
+transformation_result_disc_1_year_SD.csv|Contém os dados de transformation_result_1_year_SD.csv, porém com uma discretização sobre o redimento
+                                         calculado                                                                                               |
+transformation_result_disc_2_year_SD.csv|Contém os dados de transformation_result_2_year_SD.csv, porém com uma discretização sobre o redimento
+                                         calculado                                                                                               |
+transformation_result_disc_3_year_SD.csv|Contém os dados de transformation_result_3_year_SD.csv, porém com uma discretização sobre o redimento
+                                         calculado                                                                                               |
+transformation_result_disc_4_year_SD.csv|Contém os dados de transformation_result_4_year_SD.csv, porém com uma discretização sobre o redimento
+                                         calculado                                                                                               |
+transformation_result_disc_5_year_SD.csv|Contém os dados de transformation_result_5_year_SD.csv, porém com uma discretização sobre o redimento
+                                         calculado                                                                                               |
 
 ## Mineração
 ## Data Mining - Supervised Learning
