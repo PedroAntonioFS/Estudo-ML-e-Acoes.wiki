@@ -97,24 +97,18 @@ preprocessing_result_DF.csv|Contém os dados fundamentalistas pré-processados  
 Arquivos de saída
 nome                                    |descrição                                                                                               |
 ----------------------------------------|--------------------------------------------------------------------------------------------------------|
-transformation_result_SD.csv            |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5
-                                         anos                                                                                                    |
+transformation_result_SD.csv            |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1, 2, 3, 4 e 5 anos|
 transformation_result_1_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 1 ano           |
 transformation_result_2_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 2 anos          |
 transformation_result_3_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 3 anos          |
 transformation_result_4_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 4 anos          |
 transformation_result_5_year_SD.csv     |Contém a base com dados fundamentalistas cotações correntes de cada ano e cotações após 5 anos          |
 transformation_result_disc_SD.csv       |Contém os dados de transformation_result_SD.csv, porém com uma discretização sobre o redimento calculado|
-transformation_result_disc_1_year_SD.csv|Contém os dados de transformation_result_1_year_SD.csv, porém com uma discretização sobre o redimento
-                                         calculado                                                                                               |
-transformation_result_disc_2_year_SD.csv|Contém os dados de transformation_result_2_year_SD.csv, porém com uma discretização sobre o redimento
-                                         calculado                                                                                               |
-transformation_result_disc_3_year_SD.csv|Contém os dados de transformation_result_3_year_SD.csv, porém com uma discretização sobre o redimento
-                                         calculado                                                                                               |
-transformation_result_disc_4_year_SD.csv|Contém os dados de transformation_result_4_year_SD.csv, porém com uma discretização sobre o redimento
-                                         calculado                                                                                               |
-transformation_result_disc_5_year_SD.csv|Contém os dados de transformation_result_5_year_SD.csv, porém com uma discretização sobre o redimento
-                                         calculado                                                                                               |
+transformation_result_disc_1_year_SD.csv|Contém os dados de transformation_result_1_year_SD.csv, porém com uma discretização sobre o redimento calculado|
+transformation_result_disc_2_year_SD.csv|Contém os dados de transformation_result_2_year_SD.csv, porém com uma discretização sobre o redimento calculado|
+transformation_result_disc_3_year_SD.csv|Contém os dados de transformation_result_3_year_SD.csv, porém com uma discretização sobre o redimento calculado|
+transformation_result_disc_4_year_SD.csv|Contém os dados de transformation_result_4_year_SD.csv, porém com uma discretização sobre o redimento calculado|
+transformation_result_disc_5_year_SD.csv|Contém os dados de transformation_result_5_year_SD.csv, porém com uma discretização sobre o redimento calculado|
 
 ## Mineração
 ## Data Mining - Supervised Learning
@@ -134,14 +128,14 @@ transformation_result_5_year_SD.csv|Contém a base com dados fundamentalistas co
 
 
 Arquivos de saída
-nome       |descrição                                                                                                                               |
------------|----------------------------------------------------------------------------------------------------------------------------------------|
+nome       |descrição                                                                                                                             |
+-----------|--------------------------------------------------------------------------------------------------------------------------------------|
 tree.jpeg  |Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 1, 2, 3, 4 e 5 anos|
-tree_1.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 1 ano              |
-tree_2.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 2 anos             |
-tree_3.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 3 anos             |
-tree_4.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 4 anos             |
-tree_5.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 5 anos             |
+tree_1.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 1 ano            |
+tree_2.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 2 anos           |
+tree_3.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 3 anos           |
+tree_4.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 4 anos           |
+tree_5.jpeg|Contém a representação gráfica da árvore de decisão obtida no treinamento com as contações correntes e cotações após 5 anos           |
 
 ## Data Mining - Unsupervised Learning
 [source](https://github.com/PedroAntonioFS/Estudo-ML-e-Acoes/blob/dev/Data%20Mining%20-%20Unsupervised%20Learning.ipynb)
